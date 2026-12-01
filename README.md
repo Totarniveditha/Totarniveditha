@@ -31,50 +31,29 @@ Currently focused on strengthening my programming fundamentals and developing re
 </div>
 
 ---
-
 ## Selected Projects
 
 <div align="center">
 
-### 01 — AI Career & Job Readiness Platform
-
-An AI-powered platform designed to analyze resumes, extract skills, and help users understand their career readiness.
-
 <a href="https://github.com/Totarniveditha/ai-career-job-matching">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=ai-career-job-matching&hide_border=true&bg_color=0B0B0F&title_color=C4B5FD&text_color=A1A1AA&icon_color=8B5CF6" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=ai-career-job-matching&theme=github_dark&hide_border=true" />
 </a>
-
-<br/><br/>
-
-### 02 — Scholyx
-
-A scholarship platform that helps students discover scholarship opportunities and manage their applications.
 
 <a href="https://github.com/Totarniveditha/Scholyx">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=Scholyx&hide_border=true&bg_color=0B0B0F&title_color=C4B5FD&text_color=A1A1AA&icon_color=8B5CF6" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=Scholyx&theme=github_dark&hide_border=true" />
 </a>
-
-<br/><br/>
-
-### 03 — Personal Portfolio
-
-A personal website showcasing my projects, skills, and developer journey.
-
-<a href="https://niveditha-portfolio-plum.vercel.app/">
-  <img src="https://img.shields.io/badge/VIEW%20LIVE%20PORTFOLIO-18181B?style=flat-square&logo=vercel&logoColor=C4B5FD" />
-</a>
-
-<br/><br/>
-
-### 04 — CoRE-Web
-
-Contributing to a collaborative web development project by building reusable UI components and improving interface states.
 
 <a href="https://github.com/Totarniveditha/Core-Web">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=Core-Web&hide_border=true&bg_color=0B0B0F&title_color=C4B5FD&text_color=A1A1AA&icon_color=8B5CF6" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=Core-Web&theme=github_dark&hide_border=true" />
 </a>
 
 </div>
+
+### Personal Portfolio
+
+A personal website showcasing my projects, skills, and developer journey.
+
+[View Live Portfolio →](https://niveditha-portfolio-plum.vercel.app/)
 
 ---
 
