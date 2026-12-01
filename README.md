@@ -31,30 +31,58 @@ Currently focused on strengthening my programming fundamentals and developing re
 </div>
 
 ---
-## Selected Projects
+## Selected Work
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Totarniveditha/ai-career-job-matching">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=ai-career-job-matching&theme=github_dark&hide_border=true" />
-</a>
+### 01 / AI Career Platform
 
-<a href="https://github.com/Totarniveditha/Scholyx">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=Scholyx&theme=github_dark&hide_border=true" />
-</a>
+An AI-powered career readiness platform that analyzes resumes, extracts skills, and helps users identify skill gaps.
 
-<a href="https://github.com/Totarniveditha/Core-Web">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Totarniveditha&repo=Core-Web&theme=github_dark&hide_border=true" />
-</a>
+`Python` `Django` `AI`
 
-</div>
+[View Repository ↗](https://github.com/Totarniveditha/ai-career-job-matching)
 
-### Personal Portfolio
+</td>
+<td width="50%" valign="top">
 
-A personal website showcasing my projects, skills, and developer journey.
+### 02 / Scholyx
 
-[View Live Portfolio →](https://niveditha-portfolio-plum.vercel.app/)
+A scholarship platform designed to help students discover opportunities and manage their applications.
 
+`Django` `React` `JavaScript`
+
+[View Repository ↗](https://github.com/Totarniveditha/Scholyx)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / Personal Portfolio
+
+A personal website presenting my projects, skills, and developer journey.
+
+`Next.js` `TypeScript` `CSS`
+
+[Visit Website ↗](https://niveditha-portfolio-plum.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / CoRE-Web
+
+Contributing reusable UI components and improving loading, empty, and error states in a collaborative web project.
+
+`Next.js` `TypeScript` `Tailwind`
+
+[View Repository ↗](https://github.com/Totarniveditha/Core-Web)
+
+</td>
+</tr>
+</table>
 ---
 
 <div align="center">
