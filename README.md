@@ -58,7 +58,7 @@ A personal portfolio showcasing my projects, skills, and developer journey.
 
 - Portfolio: [niveditha-portfolio-plum.vercel.app](https://niveditha-portfolio-plum.vercel.app/)
 - GitHub: [@Totarniveditha](https://github.com/Totarniveditha)
-- LinkedIn: Add your LinkedIn profile link here
+- LinkedIn: (https://www.linkedin.com/in/niveditha-totar-4072b1398/)
 
 ---
 
