@@ -1,92 +1,80 @@
- <div align="center">
+# NIVEDITHA TOTAR
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0F&height=160&section=header&text=NIVEDITHA%20TOTAR&fontSize=38&fontColor=C4B5FD&fontAlignY=42&desc=Computer%20Science%20%7C%20Software%20Development%20%7C%20AI&descSize=14&descAlignY=68&descColor=9CA3AF" width="100%" />
+**Computer Science Engineering · Software Developer · AI Enthusiast**
 
-<br/>
-
-<a href="https://niveditha-portfolio-plum.vercel.app/">
-  <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-7C3AED?style=flat-square&logo=vercel&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
-## About
-
-I'm a Computer Science Engineering student interested in software development, artificial intelligence, and building practical applications.
-
-I enjoy learning through projects, exploring new technologies, and collaborating with others to create meaningful solutions.
-
-Currently focused on strengthening my programming fundamentals and developing real-world applications.
+*Building practical software. Learning through projects.*
 
 ---
 
-## Technologies
+### ABOUT
 
-<div align="center">
+I'm a Computer Science Engineering student interested in building meaningful software and exploring how technology can solve real-world problems.
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,react,nextjs,django,html,css,git,github&theme=dark" />
-
-</div>
+I enjoy working across backend development, AI-based applications, and modern web technologies — turning ideas into projects that are useful, thoughtful, and well-built.
 
 ---
-## Selected Work
+
+### SELECTED WORK
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01 / AI Career Platform
+#### 01 / AI Career Platform
 
-An AI-powered career readiness platform that analyzes resumes, extracts skills, and helps users identify skill gaps.
+An AI-based career readiness platform that extracts resume skills and helps users understand their career skill gaps.
 
-`Python` `Django` `AI`
+**Stack:** Python · Django · AI
 
-[View Repository ↗](https://github.com/Totarniveditha/ai-career-job-matching)
+[View repository](https://github.com/Totarniveditha/ai-career-job-matching)
 
 </td>
 <td width="50%" valign="top">
 
-### 02 / Scholyx
+#### 02 / Scholyx
 
-A scholarship platform designed to help students discover opportunities and manage their applications.
+A scholarship platform designed to help students discover opportunities and manage scholarship applications.
 
-`Django` `React` `JavaScript`
+**Stack:** Django · React · JavaScript
 
-[View Repository ↗](https://github.com/Totarniveditha/Scholyx)
+[View repository](https://github.com/Totarniveditha/Scholyx)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / Personal Portfolio
+#### 03 / Portfolio
 
-A personal website presenting my projects, skills, and developer journey.
+A personal portfolio built to present my projects, skills, and developer journey.
 
-`Next.js` `TypeScript` `CSS`
+**Stack:** Next.js · TypeScript · CSS
 
-[Visit Website ↗](https://niveditha-portfolio-plum.vercel.app/)
+[Visit website](https://niveditha-portfolio-plum.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / CoRE-Web
+#### 04 / CoRE-Web
 
-Contributing reusable UI components and improving loading, empty, and error states in a collaborative web project.
+Contributing reusable interface components and improving UI states in a collaborative web project.
 
-`Next.js` `TypeScript` `Tailwind`
+**Stack:** Next.js · TypeScript · Tailwind CSS
 
-[View Repository ↗](https://github.com/Totarniveditha/Core-Web)
+[View repository](https://github.com/Totarniveditha/Core-Web)
 
 </td>
 </tr>
 </table>
+
 ---
 
-<div align="center">
+### TECHNOLOGIES
 
-<sub>Always learning. Always building.</sub>
+`C` · `C++` · `Python` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `Django` · `Git` · `GitHub`
 
-</div>
+---
+
+<p align="center">
+  <sub>Always learning. Always building.</sub>
+</p>
