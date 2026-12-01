@@ -1,47 +1,62 @@
-<!-- ✦ PROFILE BANNER -->
-<p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Dark violet abstract banner" />
+ <p align="center">
+  <strong><sup>✦ SOFTWARE DEVELOPMENT · AI · WEB</sup></strong>
 </p>
 
-<h1 align="center">
-  NIVEDITHA TOTAR
-</h1>
+<h1 align="center">NIVEDITHA TOTAR</h1>
 
 <p align="center">
-  <code>COMPUTER SCIENCE ENGINEERING</code>
-  &nbsp; ✦ &nbsp;
-  <code>SOFTWARE DEVELOPER</code>
-  &nbsp; ✦ &nbsp;
-  <code>AI ENTHUSIAST</code>
+  Computer Science Engineering
 </p>
 
 <p align="center">
-  <em>Building practical software. Learning through projects.</em>
+  <em>Building ideas into practical software.</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILD-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/LEARN-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/GROW-8B5CF6?style=flat-square" />
+  <code>learn</code> &nbsp; ◆ &nbsp; <code>build</code> &nbsp; ◆ &nbsp; <code>improve</code>
 </p>
 
 ---
 
-## ✦ ABOUT
+### ✦ 01 — PROFILE
 
-I'm a Computer Science Engineering student interested in building meaningful software and exploring how technology can solve real-world problems.
+I'm a Computer Science Engineering student interested in software development, artificial intelligence, and creating useful applications.
 
-I enjoy working across backend development, AI-based applications, and modern web technologies — turning ideas into projects that are useful, thoughtful, and well-built.
+I enjoy exploring new technologies, solving problems, and learning by building real projects.
 
 ---
 
-## ✦ TECHNOLOGIES
+### ✦ 02 — TECHNICAL TOOLKIT
 
-<p>
-  <img src="https://img.shields.io/badge/C-8B5CF6?style=flat-square&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-8B5CF6?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-8B5CF6?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-8B5CF6?style=flat-square&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-8B5CF6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-8B5CF6?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.sh
+| Area | Technologies |
+|---|---|
+| Languages | C · C++ · Python · JavaScript · TypeScript |
+| Frontend | HTML · CSS · React · Next.js · Tailwind CSS |
+| Backend | Django · Django REST Framework |
+| Tools | Git · GitHub · VS Code |
+
+---
+
+### ✦ 03 — SELECTED PROJECTS
+
+| Project | Description | Stack |
+|---|---|---|
+| [AI Career Platform](https://github.com/Totarniveditha/ai-career-job-matching) | AI-powered resume skill extraction and career readiness | Python · Django · AI |
+| [Scholyx](https://github.com/Totarniveditha/Scholyx) | Scholarship discovery and application tracking | Django · React |
+| [Personal Portfolio](https://niveditha-portfolio-plum.vercel.app/) | Personal website showcasing projects and skills | Next.js · TypeScript |
+| [CoRE-Web](https://github.com/Totarniveditha/Core-Web) | Collaborative UI component development | Next.js · TypeScript · Tailwind |
+
+---
+
+### ✦ 04 — CURRENT FOCUS
+
+- Strengthening problem-solving and programming fundamentals
+- Building full-stack applications
+- Exploring AI-powered software
+- Contributing to collaborative projects
+
+---
+
+<p align="center">
+  <strong>Always learning. Always building.</strong>
+</p>
